@@ -1,8 +1,8 @@
 {
-  "geode": "5.5.3",
+  "geode": "6.1.0",
   "gd": {
-    "win": "2.2081",
-    "mac": "2.2081"
+    "win": "2.2091",
+    "mac": "2.2091"
   },
   "version": "v1.2.0",
   "id": "iswilljr.enter-search",
